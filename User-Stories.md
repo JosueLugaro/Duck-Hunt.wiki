@@ -22,7 +22,9 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 # Product Posts (Ducks)
 As a logged in user, I can post to Duck Hunt, so that others can see my post
-* A button appears in the navigation to add a new post
+
+-[ ] A button appears in the navigation to add a new post
+
 * When the button is clicked a modal form for a new post is opened
 * After filling out the form with name, image, and description they click the submit button to post
 * There post will then appear in the main feed
