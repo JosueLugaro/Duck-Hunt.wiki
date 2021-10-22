@@ -4,4 +4,4 @@ Welcome to the Duck-Hunt wiki!
 
 * [User Stories](https://github.com/JosueLugaro/Duck-Hunt/wiki/User-Stories)
 
-* [Wireframes](https://github.com/JosueLugaro/Duck-Hunt/wiki/Wireframe)
+* [Wireframes](https://github.com/JosueLugaro/Duck-Hunt/wiki/Wireframes)
